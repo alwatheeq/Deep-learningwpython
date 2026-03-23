@@ -1,1 +1,72 @@
+# Student: ABDULLAH AYYASH 229910877
 
+# Responsibilities
+
+# Project Setup
+- Created the GitHub repository and folder structure
+- Downloaded and prepared the UCI Adult Income dataset
+- Wrote and ran src/data_prep.py — handled all cleaning,
+  encoding, normalization, and train/val/test splitting
+- Pushed processed data and initial structure to GitHub
+  so Person B could pull and start working
+
+# Baseline Models
+- Wrote and ran src/model.py — baseline MLP with no
+  regularization, establishing the 0.8507 benchmark
+- Wrote and ran src/linear_baseline.py — logistic
+  regression reference point (0.8485)
+
+# Experiments
+- Wrote and ran src/experiment_l2.py
+  (best alpha=0.001, test acc=0.8502)
+- Wrote and ran src/experiment_l1.py
+  (best alpha=0.001, test acc=0.8497, sparsity=98.38%)
+- Wrote and ran src/experiment_dropout.py
+  (best p=0.2, test acc=0.8487)
+- Wrote and ran src/experiment_early_stopping.py
+  (best patience=5, stopped at epoch 26, test acc=0.8490)
+
+# Final Integration
+- Wrote and ran src/experiment_combined.py combining
+  all best hyperparameters simultaneously (test acc=0.8449)
+- Wrote and ran src/generate_plots.py producing all
+  4 comparison charts in results/plots/
+- Wrote REPORT.md sections: 1, 2, 3, 4, 5, 6, 7, 8,
+  16, 17, 18
+# ---------------------------------------------------------------------------------------------------------#
+# Student: ELE BEN MESSAOUD 220911597
+
+# Responsibilities
+
+# Onboarding
+- Pulled the repository from GitHub after Person A
+  pushed the processed data and baseline code
+- Verified the processed data files loaded correctly
+  on a separate machine
+
+# Experiments
+- Wrote and ran src/experiment_batchnorm.py
+  (with BatchNorm test acc=0.8495, +0.0017 improvement,
+  faster convergence visible at epoch 10)
+- Wrote and ran src/experiment_label_smoothing.py
+  (best epsilon=0.0, smoothing provided no improvement)
+- Wrote and ran src/experiment_augmentation.py
+  (best noise_std=0.0, augmentation provided no
+  improvement on tabular data)
+- Wrote and ran src/experiment_bagging.py
+  (5-model ensemble, test acc=0.8498)
+
+# Architecture & Activation Analysis
+- Wrote and ran src/experiment_architecture.py
+  comparing 6 architecture variants across depth
+  and width — baseline (2x256-128) was optimal
+- Wrote and ran src/experiment_activations.py
+  comparing ReLU, Tanh, Sigmoid, Leaky ReLU, ELU —
+  documented vanishing gradient behavior in Sigmoid
+  (Val Acc 0.7512 at epoch 5 vs ReLU 0.8302)
+
+# Documentation
+- Wrote REPORT.md sections: 9, 10, 11, 12, 13,
+  14, 15
+- Reviewed and cross-checked all results in
+  results/summary.txt against reported numbers

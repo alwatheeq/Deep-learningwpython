@@ -1,0 +1,12 @@
+Baseline MLP (no regularization) — Test Accuracy: 0.8507logistic_regression: test_acc=0.8437
+l2_best (alpha=0.001): test_acc=0.8502
+l1_best (alpha=0.001): test_acc=0.8497
+dropout_best (p=0.2): test_acc=0.8487
+early_stopping_best (patience=5): test_acc=0.8490
+batch_normalization: test_acc=0.8495
+label_smoothing_best (eps=0.0): test_acc=0.8507
+augmentation_best (noise_std=0.0): test_acc=0.8507
+combined_best: test_acc=0.8449
+bagging_ensemble (5 models): test_acc=0.8498
+best_architecture (Baseline       (2x256-128)): test_acc=0.8507
+best_activation (ReLU): test_acc=0.8507
